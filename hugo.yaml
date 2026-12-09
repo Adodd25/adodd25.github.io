@@ -77,8 +77,8 @@ params:
     Buttons:
       - name: "View my resume"
         url: "resume/"
-      - name: "Read my story"
-        url: "posts/my-story/"
+      # - name: "Read my story" # hidden with the My Story page
+      #   url: "posts/my-story/"
       - name: "About me"
         url: "about/"
 
@@ -111,26 +111,28 @@ menu:
       name: Resume
       url: resume/
       weight: 20
-    - identifier: menu-story
-      name: My Story
-      url: posts/my-story/
-      weight: 30
-    - identifier: menu-beliefs
-      name: Beliefs
-      url: posts/beliefs/
-      weight: 40
-    - identifier: menu-now
-      name: Now
-      url: posts/now/
-      weight: 50
-    - identifier: menu-tracker
-      name: VC Tracker
-      url: posts/cyber-vc-prep/
-      weight: 60
-    - identifier: search
-      name: Search
-      url: search/
-      weight: 70
+    # Hidden for now. To bring a page back, uncomment its entry here and set
+    # `draft: false` in its file under content/.
+    # - identifier: menu-story
+    #   name: My Story
+    #   url: posts/my-story/
+    #   weight: 30
+    # - identifier: menu-beliefs
+    #   name: Beliefs
+    #   url: posts/beliefs/
+    #   weight: 40
+    # - identifier: menu-now
+    #   name: Now
+    #   url: posts/now/
+    #   weight: 50
+    # - identifier: menu-tracker
+    #   name: VC Tracker
+    #   url: posts/cyber-vc-prep/
+    #   weight: 60
+    # - identifier: search
+    #   name: Search
+    #   url: search/
+    #   weight: 70
 
 markup:
   goldmark:

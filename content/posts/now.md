@@ -1,4 +1,6 @@
 ---
+# Hidden for now: set draft to false (or delete this line) to put the page back up.
+draft: true
 title: "Now"
 date: 2026-02-19
 lastmod: 2026-02-19

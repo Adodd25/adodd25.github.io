@@ -1,4 +1,6 @@
 ---
+# Hidden for now: set draft to false (or delete this line) to put the page back up.
+draft: true
 title: "My Story"
 date: 2026-01-17
 lastmod: 2026-11-17

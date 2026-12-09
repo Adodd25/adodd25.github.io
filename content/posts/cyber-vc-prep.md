@@ -1,4 +1,6 @@
 ---
+# Hidden for now: set draft to false (or delete this line) to put the page back up.
+draft: true
 title: "Cybersecurity VC Prep Tracker"
 date: 2026-08-16
 lastmod: 2026-11-17

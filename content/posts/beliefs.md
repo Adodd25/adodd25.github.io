@@ -1,4 +1,6 @@
 ---
+# Hidden for now: set draft to false (or delete this line) to put the page back up.
+draft: true
 title: "What I Believe"
 date: 2026-01-17
 lastmod: 2026-02-10
